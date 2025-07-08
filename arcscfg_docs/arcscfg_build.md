@@ -1,6 +1,7 @@
 # arcscfg build
 
-```usage: arcscfg build [-h] [-w WORKSPACE] [-u UNDERLAY] [-bs BUILD_SCRIPT]
+```
+usage: arcscfg build [-h] [-w WORKSPACE] [-u UNDERLAY] [-bs BUILD_SCRIPT]
                      [-si]
 
 Build ROS 2 workspaces.
@@ -17,4 +18,5 @@ options:
                         matching to existing scripts). (default: None)
   -si, --symlink-install
                         Use symlinks instead of copying files where possible.
-                        (default: False)```
+                        (default: False)
+```
