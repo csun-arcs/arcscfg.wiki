@@ -1,6 +1,7 @@
 # arcscfg CLI
 
-```usage: arcscfg [-h] [-v {debug,info,warning,error,critical,silent}]
+```
+usage: arcscfg [-h] [-v {debug,info,warning,error,critical,silent}]
                [-lfp LOG_FILE_PATH] [-lms LOG_MAX_SIZE]
                [-lbc LOG_BACKUP_COUNT] [-bd BACKUP_DIR] [-bkc BACKUP_COUNT]
                [-y] [-d] [-n]
@@ -47,4 +48,5 @@ Commands:
     setup               Set up ROS 2 workspaces using workspace configuration
                         files.
     build               Build ROS 2 workspaces.
-    update              Update ROS 2 workspace repositories.```
+    update              Update ROS 2 workspace repositories.
+```

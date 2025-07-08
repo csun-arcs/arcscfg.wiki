@@ -1,6 +1,7 @@
 # arcscfg install
 
-```usage: arcscfg install [-h] [-ir] [-id]
+```
+usage: arcscfg install [-h] [-ir] [-id]
                        [-rd {ardent,bouncy,crystal,dashing,eloquent,foxy,galactic,humble,iron,jazzy,rolling}]
                        [-rswl ROS_SOURCE_WORKSPACE_PATH] [-rsr ROS_SOURCE_REF]
                        [-df DEPENDENCY_FILE] [-pim {user,pipx,venv}]
@@ -27,4 +28,5 @@ options:
   -pim {user,pipx,venv}, --pip-install-method {user,pipx,venv}
                         Method to install pip packages: 'user' installs with '
                         --user', 'pipx' uses pipx, 'venv' uses a virtual
-                        environment. (default: pipx)```
+                        environment. (default: pipx)
+```

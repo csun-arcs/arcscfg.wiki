@@ -1,6 +1,7 @@
 # arcscfg setup
 
-```usage: arcscfg setup [-h] [-wc WORKSPACE_CONFIG] [-w WORKSPACE]
+```
+usage: arcscfg setup [-h] [-wc WORKSPACE_CONFIG] [-w WORKSPACE]
                      [-pdf [PACKAGE_DEPENDENCY_FILES ...]] [-rs]
                      [-mr MAX_RETRIES] [-t {ssh,https}] [-ho HOST]
 
@@ -30,4 +31,5 @@ options:
   -t {ssh,https}, --transport {ssh,https}
                         Git transport/protocol to use. (default: )
   -ho HOST, --host HOST
-                        Git host site. (default: github.com)```
+                        Git host site. (default: github.com)
+```
